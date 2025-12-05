@@ -1,0 +1,163 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    background: #ffffff;
+}
+
+.contact-container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.contact-left, .contact-right {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-left {
+    gap: 10px;
+}
+
+.contact-right {
+    gap: 20px;
+}
+
+.contact-right-title h2 {
+    font-weight: 600;
+    color: black;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+/* hr css */
+
+.contact-right-title hr{
+    border: none;
+    width: 120px;
+    height: 5px;
+    background-color: black;
+    border-radius: 10px;
+    margin-bottom: 7px;
+}
+
+.contact-left hr{
+    border: none;
+    width: 200px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+    height: 4px;
+    background-color: black;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.contact-left .info hr{
+    border: none;
+    width: 120px;
+    height: 4px;
+    background-color: black;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.contact-inputs {
+    width: 90%;
+    height: 50px;
+    border: 2px solid lightgray;
+    outline: none;
+    padding-left: 25px;
+    font-weight: 500;
+    color: #666;
+    border-radius: 50px;
+}
+
+.contact-inputs::placeholder {
+    color: #a9a9a9;
+}
+
+.contact-right textarea {
+    height: 140px;
+    padding: 15px 25px;
+    border-radius: 20px;
+    resize: none;
+    border: 2px solid lightgray;
+}
+
+.contact-right button {
+    align-self: flex-start;
+    padding: 10px 30px;
+    font-size: 20px;
+    color: #fff;
+    background: black;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.contact-left p {
+    color: rgb(122, 122, 122);
+}
+
+.contact-left .contact-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-left .contact-info span {
+    font-size: 20px;
+    margin-top: 12px;
+}
+
+.contact-left .contact-info h1 {
+    font-size: 23px;
+    margin: 7px 0 0;
+    font-family: sans-serif;
+    color: black;
+}
+
+.contact-left .info h2 {
+    font-size: 18px;
+    color: rgb(122, 122, 122);
+}
+
+/* Responsive */
+@media (max-width: 807px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 20px 35px 20px 20px;
+        width: 100%;
+    }
+
+    .contact-inputs {
+        width: 100%;
+    }
+
+    .contact-left, .contact-right {
+        flex: 1 1 100%;
+    }
+}
+
+@media only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .contact-left, .contact-right {
+        flex: 1 1 100%;
+    }
+
+    .contact-inputs {
+        width: 100%;
+    }
+}

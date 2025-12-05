@@ -1,0 +1,314 @@
+
+
+.container {
+    width: 100%;
+    height: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+    box-sizing: border-box;
+  }
+  
+  body {
+    width: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+  }
+  
+  .slider {
+    width: 90%;
+    max-height: 35rem;
+    display: grid;
+    grid-template-columns: repeat(3, 100%);
+    overflow: hidden;
+    margin: 3rem auto;
+    border-radius: 15px;
+    position: relative;
+  }
+  
+  .slider_item {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    animation: sliding 10s linear infinite;
+    position: relative;
+  }
+  
+  .slider_item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .slider_item::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+  }
+  
+  @keyframes sliding {
+    0%, 20% {
+      transform: translateX(0);
+    }
+    25%, 50% {
+      transform: translateX(-100%);
+    }
+    55%, 98% {
+      transform: translateX(-200%);
+    }
+  }
+
+  /* moto-css  */
+  .moto-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;     /* Full height of slider */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;  /* So clicks go through to slider if needed */
+    background: rgba(0, 0, 0, 0.3); /* optional dark overlay */
+    z-index: 10;
+  }
+  
+  .moto-text {
+    color: lightgray;
+    font-size: 3.5rem;    /* Big font */
+    font-weight: 700;
+    text-align: center;
+    max-width: 90%;
+    line-height: 1.2;
+    user-select: none;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+  }
+  
+ 
+  
+  .enhance {
+    display: flex;
+    font-size: 1.5rem;
+    position: relative;
+    width: 100%;
+    height: 16vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #e0e0e0;
+    border-radius: 12px;
+    margin-top: 2rem;
+  }
+  
+  .enhance h1 {
+    font-weight: 400;
+    margin: 0;
+    letter-spacing: 1rem;
+  }
+  
+  .heading {
+    width: 100%;
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+  
+  .heading h1 {
+    margin: 0 auto;
+    font-size: 2rem;
+    color: #666;
+  }
+  
+  .lorem {
+    display: block;
+    width: 100%;
+    margin: 1rem 0;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+    text-align: justify;
+  }
+  
+  .acc-heading {
+    width: 100%;
+    margin-top: 2rem;
+    text-align: center;
+  }
+  
+  .acc-heading h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #666;
+  }
+  
+  .our-services {
+    width: 100%;
+    height: auto;
+    background: #000;
+    color: #fff;
+    padding: 2rem;
+    border-radius: 3.5rem;
+    margin-top: 2rem;
+  }
+  
+  .ser-heading {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  .ser-heading h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+  
+  .services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .services h2 {
+    flex: 1 1 250px;
+    background: #fff;
+    color: #000;
+    padding: 1.5rem;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .know-more-wrapper {
+    margin-top: 20px;
+}
+
+.know-more-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #000;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    
+}
+
+.know-more-btn:hover {
+    background: #fff;
+    color: #000;
+    transform: translateY(+2.5px);
+}
+
+  .accordion-class {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+  }
+  
+  .accordion {
+    width: 80%;
+    max-width: 800px;
+  }
+  
+  .accordion li {
+    background: #fff;
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    list-style: none;
+  }
+  
+  .accordion li label {
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  label::before {
+    content: '+';
+    margin-right: 10px;
+    font-size: 1.5rem;
+  }
+  
+  input[type="radio"] {
+    display: none;
+  }
+  
+  .accordion .content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    color: #444;
+    line-height: 1.5;
+    padding: 0 0.5rem;
+  }
+  
+  .accordion input[type="radio"]:checked + label + .content {
+    max-height: 300px;
+    padding-top: 0.5rem;
+  }
+  
+  .accordion input[type="radio"]:checked + label::before {
+    content: '-';
+  }
+  
+  
+  .footer-div {
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+  }
+  
+  /* NDT-specific professional sections */
+  .ndt-headings {
+    text-align: center;
+    margin: 3rem 0 1rem;
+  }
+  
+  .ndt-headings h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  .ndt-headings p {
+    font-size: 1rem;
+    color: #666;
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  @media screen and (max-width: 1024px) 
+  {
+     .enhance h1{
+      letter-spacing:0;
+      font-size: 30px;
+     }
+     .moto-text{
+      font-size: 2rem;
+      font-weight: 550;
+     }
+    }
+
+ 
+  

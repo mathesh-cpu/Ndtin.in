@@ -1,0 +1,275 @@
+
+.Container{
+    width: 100%;
+    height: 160vh;
+    padding-right:5px ;
+    box-sizing: border-box;
+}
+.serv_image{
+ display: flex;
+ padding: 30px;
+}
+.serv_image img{
+    flex:1;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin-left: 80px;
+    border-radius: 35px;
+}
+.serv_image p {
+    width: 100%;
+    max-width: 800px; /* optional: to avoid too wide paragraphs */
+    margin: 1.5rem auto; /* centers and spaces paragraphs nicely */
+    padding: 1rem 1.5rem;
+    background: #fff;
+    border-radius: 5px;
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.6;
+    letter-spacing: 0.3px; /* subtle and readable */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* optional soft shadow for depth */
+}
+
+
+
+
+.ins-heading{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    margin: 80px;
+    padding: 10px;
+    align-items: center;
+    
+}
+.ins-heading h1{
+    margin-left: 25rem;
+    font-size: 40px;
+}
+.ins-lists{
+    width: 100%;
+    height: 2vh;
+    display: flex;
+    margin: 50px;
+    color: #666;
+    
+}
+.ins-lists h2{
+    width: 100%;
+    height: 10vh;
+    font-size: 40px;
+    font-weight: 500;
+    
+}
+
+.ins-p{
+    width: 100%;
+    display: flex;
+    height: auto;
+    color: rgb(216, 210, 210);
+    
+}
+.ins-p p{
+    width: 100%;
+    margin: 0 25px 0 25px;
+    letter-spacing: 2px;
+    background: #fff;
+    border-radius: 5px;
+    color: #555;
+}
+
+.UI-image {
+    width: 100%;
+    height: 80vh;
+    margin: 2px;
+    display: flex;
+    margin-left: 9rem; 
+    align-items: center;         /* vertically center image & button */
+    justify-content: space-between; /* pushes image left, button right */
+}
+
+.UI-image img {
+    width: 40%;
+    height:80%;
+    border-radius: 6rem;
+    border: 5px solid #000;
+}
+
+.know-more-wrapper {
+    margin-top: 20px;
+    /* NEW: make sure it doesn’t shrink in flexbox */
+    flex-shrink: 0;
+}
+
+.know-more-btn {
+    display: inline-flex; /* keeps text and arrow aligned side-by-side */
+    align-items: center;  /* vertical centering */
+    justify-content: center; /* centers content inside button */
+    width: 25%;
+    height: 15%;
+    padding: 18px 13px;
+    background: #000;
+    color: #fff;
+    border-radius: 65px;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 550;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    margin-right: 25%;
+    text-align: center;
+}
+.know-more-btn:hover {
+    background: #fff;
+    color: #000;
+    transform: translateY(-2.5px);
+}
+.know-more-btn .arrow {
+    width: 23px;
+    height: 18px;
+    margin-left: 0.5rem;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+.know-more-btn:hover .arrow {
+    filter: invert(1); /* white ↔ black */
+    transform: translateX(3px);
+}
+
+.footer-div{
+    width: 100%;
+    height: 30vh;
+    
+  }
+
+
+
+/* media css  */
+
+@media (max-width:807px){
+    .Container{
+        width: 100%;
+        height: 100vh;
+        padding-left:10px ;
+        box-sizing: border-box;
+    }
+    .serv_image{
+        display: block;
+        padding: 0;
+        margin-right: 0.5rem;
+    }
+    .serv_image img{
+        margin-left: 30px;
+    }
+    .serv_image p{
+        margin:  2rem 30px 0 20px;
+    }
+    .ins-heading{
+        margin: 20px;
+        height: 12vh;
+    }
+    .ins-heading h1{
+        margin-left: 0;
+        font-size: 30px;
+    }
+    .ins-lists{
+        margin: 10px 50px 30px 10px;
+    }
+    .ins-lists h2{
+        font-size: 27px;
+    }
+    .ins-p p{
+        margin: 0 15px 0 0;
+    }
+
+    /*Ui-image and know more btn */
+
+       .UI-image {
+        flex-direction: column;      /* stack vertically */
+        align-items: center;         /* center both */
+        margin-left: 0;              /* remove large left margin on small screens */
+        height: auto;                /* let height adjust naturally */
+    }
+
+    .UI-image img {
+        width: 80%;                  /* make image bigger on small screens */
+        height: auto;
+        margin-bottom: 1rem;
+    }
+
+    .know-more-wrapper {
+        margin-top: 0;
+    }
+    .know-more-btn {
+        width: 80%;         /* take most of screen width */
+        height: auto;       /* let height adjust naturally */
+        font-size: 23px;    /* smaller text */
+        margin: 0;    /* remove large margin */
+        padding: 15px 20px;
+    }
+
+    .know-more-btn .arrow {
+      display: none;
+    }
+}
+
+
+
+
+
+
+
+@media only screen and (min-device-width: 768px) and (max-device-width: 1024px){
+    .Container{
+        width: 100%;
+    }
+    .ins-heading{                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+        margin: 22px 50px 22px 210px;
+        height: 10vh;
+    }
+    .ins-heading h1{
+        margin-left: 0;
+        font-size: 40px;
+    }
+    .ins-lists{
+        margin: 10px 50px 30px 20px;
+    }
+    .ins-lists h2{
+        font-size: 27px;
+    }
+    .ins-p p{
+        margin: 0 15px 0 25px;
+    }
+  
+
+      /*Ui-image and know more btn */
+
+       .UI-image {
+        flex-direction: column;      /* stack vertically */
+        align-items: center;         /* center both */
+        margin-left: 0;              /* remove large left margin on small screens */
+        height: auto;                /* let height adjust naturally */
+    }
+
+    .UI-image img {
+        width: 80%;                  /* make image bigger on small screens */
+        height: auto;
+        margin-bottom: 1rem;
+    }
+
+    .know-more-wrapper {
+        margin-top: 0;
+    }
+    .know-more-btn {
+        width: 80%;         /* take most of screen width */
+        height: auto;       /* let height adjust naturally */
+        font-size: 23px;    /* smaller text */
+        margin: 0;    /* remove large margin */
+        padding: 15px 20px;
+    }
+
+    .know-more-btn .arrow {
+      display: none;
+    }
+}
